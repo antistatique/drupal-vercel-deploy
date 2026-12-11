@@ -39,6 +39,9 @@ variables:
   # Run the next minor automatically on every pipeline (push, MR & schedule),
   # not only on demand.
   _AUTORUN_NEXT_MINOR: 'all'
+  # Drupal 11.5+: ignore the deprecations listed in .deprecation-ignore.txt
+  # (the core ones are appended by the CI).
+  DRUPAL_DEPRECATION_FILTER_CONFIG: '{"projectIgnoreFile":"$CI_PROJECT_DIR/.deprecation-ignore.txt"}'
   # Opt in to testing $CORE_PREVIOUS_MAJOR (Drupal 10.6.x).
   OPT_IN_TEST_PREVIOUS_MAJOR: '1'
   # Opt in to testing $CORE_MAJOR_DEVELOPMENT (Drupal 12, main-dev).

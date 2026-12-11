@@ -1,0 +1,7 @@
+# Deprecation messages ignored by the drupal.org GitLab CI on Drupal 11.5+.
+# See https://project.pages.drupalcode.org/gitlab_templates/jobs/phpunit/#deprecations
+# The core .deprecation-ignore.txt is appended to this file by the CI.
+
+# @todo Remove once the module no longer depends on the deprecated toolbar
+#   module. See https://www.drupal.org/node/3223395#s-toolbar
+%The module 'toolbar' is deprecated\.%

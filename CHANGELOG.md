@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - build(docker): use Drupal 11.4 as default base image
 - ci: run Upgrade Status on Drupal 11.4
 - docs(gitlab-ci): refresh outdated Drupal versions in comments
+- ci(gitlab): ignore the toolbar module deprecation on Drupal 11.5
 - ci: test Drupal 11.5 as a stable version
 - build(docker): use Drupal 11.5 as default base image
 - ci(gitlab): always run the next minor Drupal version
