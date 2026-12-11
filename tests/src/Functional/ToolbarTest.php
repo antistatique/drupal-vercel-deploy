@@ -9,6 +9,14 @@ use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 /**
  * Tests vercel_deploy toolbar functionality.
  *
+ * The toolbar module is an optional dependency of vercel_deploy, only needed
+ * for the "Vercel Deploy" toolbar button. It is deprecated since Drupal 11.5
+ * and enabling it triggers the "The module 'toolbar' is deprecated."
+ * deprecation, ignored by the drupal.org GitLab CI through the project
+ * .deprecation-ignore.txt file.
+ *
+ * @see https://www.drupal.org/node/3223395#s-toolbar
+ *
  * @group vercel_deploy
  * @group vercel_deploy_functional
  */

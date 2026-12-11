@@ -2,6 +2,8 @@
 # See https://project.pages.drupalcode.org/gitlab_templates/jobs/phpunit/#deprecations
 # The core .deprecation-ignore.txt is appended to this file by the CI.
 
-# @todo Remove once the module no longer depends on the deprecated toolbar
-#   module. See https://www.drupal.org/node/3223395#s-toolbar
+# Drupal\Tests\vercel_deploy\Functional\ToolbarTest enables the toolbar module,
+# deprecated since Drupal 11.5, to test the optional "Vercel Deploy" toolbar
+# button. See https://www.drupal.org/node/3223395#s-toolbar
+# @todo Remove once the toolbar module is no longer tested (navigation support).
 %The module 'toolbar' is deprecated\.%

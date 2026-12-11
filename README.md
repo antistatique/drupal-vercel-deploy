@@ -24,6 +24,9 @@ Users with the proper permissions (`see vercel deploy-hook button toolbar` and
 `access vercel deploy-hook`) will see an Admin Toolbar button, clicking this button
 simply fires the Vercel Deploy process for the configured URLs.
 
+The toolbar button is only shown when the Toolbar module is enabled. This module
+does not depend on it anymore, as Toolbar is deprecated since Drupal 11.5.
+
 ## Versions
 
 This module works on Drupal 10.5+, Drupal 11 & Drupal 12 !
