@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- ci: use the upgrade-status:analyze command name
+
 ## [1.3.5] - 2026-12-14
 ### Added
 - build(deps): allow drupal/coder ^9
